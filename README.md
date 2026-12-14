@@ -1,7 +1,7 @@
 # JEU D'AVENTURE (IMAG DUNGEON)
 
 <p align="center">
-  ![Game video](./assets/readme/readme.gif)
+  <img src="./assets/readme/readme.gif" alt="Game video" >
 </p>
 
 ## Présentation du projet
