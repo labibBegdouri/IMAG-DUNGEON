@@ -1,5 +1,7 @@
 # JEU D'AVENTURE (IMAG DUNGEON)
 
+![Game video](./assets/readme/readme.gif)
+
 ## Présentation du projet
 
 Ce projet est un jeu d'aventure développé en Java orienté objet, selon une architecture **MVC** (Modèle / Vue / Contrôleur). Le joueur se réveille dans une maison inconnue et hostile. Son objectif est d'explorer les différentes salles, de gérer son inventaire, d'affronter les monstres, de recruter des alliés, de récupérer le trésor et de s'échapper par la sortie.
